@@ -1,0 +1,170 @@
+{
+  "numerical": {
+    "account_length": {
+      "min": 1.0,
+      "max": 243.0,
+      "mean": 101.06480648064806,
+      "median": 101.0
+    },
+    "number_vmail_messages": {
+      "min": 0.0,
+      "max": 51.0,
+      "mean": 8.099009900990099,
+      "median": 0.0
+    },
+    "total_day_minutes": {
+      "min": 0.0,
+      "max": 350.8,
+      "mean": 179.775097509751,
+      "median": 179.4
+    },
+    "total_day_calls": {
+      "min": 0.0,
+      "max": 165.0,
+      "mean": 100.43564356435644,
+      "median": 101.0
+    },
+    "total_day_charge": {
+      "min": 0.0,
+      "max": 59.64,
+      "mean": 30.56230723072307,
+      "median": 30.5
+    },
+    "total_eve_minutes": {
+      "min": 0.0,
+      "max": 363.7,
+      "mean": 200.98034803480348,
+      "median": 201.4
+    },
+    "total_eve_calls": {
+      "min": 0.0,
+      "max": 170.0,
+      "mean": 100.11431143114311,
+      "median": 100.0
+    },
+    "total_eve_charge": {
+      "min": 0.0,
+      "max": 30.91,
+      "mean": 17.083540354035403,
+      "median": 17.12
+    },
+    "total_night_minutes": {
+      "min": 23.2,
+      "max": 395.0,
+      "mean": 200.87203720372037,
+      "median": 201.2
+    },
+    "total_night_calls": {
+      "min": 33.0,
+      "max": 175.0,
+      "mean": 100.10771077107711,
+      "median": 100.0
+    },
+    "total_night_charge": {
+      "min": 1.04,
+      "max": 17.77,
+      "mean": 9.03932493249325,
+      "median": 9.05
+    },
+    "total_intl_minutes": {
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 10.237293729372935,
+      "median": 10.3
+    },
+    "total_intl_calls": {
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 4.4794479447944795,
+      "median": 4.0
+    },
+    "total_intl_charge": {
+      "min": 0.0,
+      "max": 5.4,
+      "mean": 2.7645814581458144,
+      "median": 2.78
+    },
+    "customer_service_calls": {
+      "min": 0.0,
+      "max": 9.0,
+      "mean": 1.5628562856285628,
+      "median": 1.0
+    }
+  },
+  "categorical": {
+    "state": {
+      "unique_values": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DC",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ]
+    },
+    "international_plan": {
+      "unique_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    "voice_mail_plan": {
+      "unique_values": [
+        "No",
+        "Yes"
+      ]
+    },
+    "area_code": {
+      "unique_values": [
+        "408",
+        "415",
+        "510"
+      ]
+    }
+  }
+}
